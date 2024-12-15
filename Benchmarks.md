@@ -4,11 +4,13 @@ This page will contain benchmarks to get an idea of librarian performance agains
 | Test Case                                   | 1MM Property Sales    |
 |---------------------------------------------|-----------------------|
 | Postgres, Parquet, Local Single File        | Header 2              |
-| Postgres, Parquet, 250k Batches             | Header 2              |
+| Postgres, Parquet, 250k Record Batches      | Header 2              |
 
 
 
 ## Methodology 
+
+Each test was executed using the following machine and go versions. The reported time is the average of 10 test executions.
 
 ### Machine
 ```
@@ -35,7 +37,13 @@ go version go1.21.3 darwin/arm64
 
 ## Datasets
 
+| Dataset Name | Description | Data Link   | Schema Link              | Configuration Link |
+|--------------|-------------|-------------|--------------------------| -------------------|
+
+
 #### 1MM Property Sales
+
+https://data.ct.gov/api/views/5mzw-sjtu/rows.csv?accessType=DOWNLOAD
 
 
 #### 4MM Consumer Complaints
