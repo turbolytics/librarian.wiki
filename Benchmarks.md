@@ -1,9 +1,11 @@
 This page will contain benchmarks to get an idea of librarian performance against different use cases and data set sizes.
 
 
-| Test Case                            | 1MM Property Sales    |
-|--------------------------------------|-----------------------|
-| Postgres, Parquet, Local Single File | Header 2              |
+| Test Case                                   | 1MM Property Sales    |
+|---------------------------------------------|-----------------------|
+| Postgres, Parquet, Local Single File        | Header 2              |
+| Postgres, Parquet, 250k Batches             | Header 2              |
+
 
 
 ## Methodology 
