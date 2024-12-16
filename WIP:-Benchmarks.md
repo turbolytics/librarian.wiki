@@ -8,11 +8,11 @@ This page will contain benchmarks to get an idea of librarian performance agains
 
 
 
-## Methodology 
+# Methodology 
 
 Each test was executed using the following machine and go versions. The reported time is the average of 10 test executions.
 
-### Machine
+## Machine
 ```
 Hardware:
 
@@ -28,25 +28,25 @@ Hardware:
       OS Loader Version: 10151.41.12
 ```
 
-### Go Configuration
+## Go Configuration
 
 ```
 go version
 go version go1.21.3 darwin/arm64
 ```
 
-## Datasets
+# Datasets
 
 | Dataset Name | Description | Data Link   | Schema Link              | Configuration Link |
 |--------------|-------------|-------------|--------------------------| -------------------|
 
 
-#### 1MM Property Sales
+## 1MM Property Sales
 
 https://data.ct.gov/api/views/5mzw-sjtu/rows.csv?accessType=DOWNLOAD
 
 
-#### 4MM Consumer Complaints
+## 4MM Consumer Complaints
 
 https://www.consumerfinance.gov/data-research/consumer-complaints/#download-the-data
 
