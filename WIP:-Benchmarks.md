@@ -38,8 +38,8 @@ go version go1.21.3 darwin/arm64
 
 # Datasets
 
-| Dataset Name | Description | Data Link   | Schema Link              | Configuration Link |
-|--------------|-------------|-------------|--------------------------| -------------------|
+| Dataset Name | Description | Data Link   | Schema Link              | Configuration Link | Input # of Rows | Parquet Size Bytes |
+|--------------|-------------|-------------|--------------------------| -------------------|-----------------|--------------------|
 
 
 ## 1MM Property Sales
