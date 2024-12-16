@@ -4,8 +4,8 @@ This page will contain benchmarks to get an idea of librarian performance agains
 
 | Test Case                                   | 1MM Property Sales    | 4MM Consumer Complaints |
 |---------------------------------------------|-----------------------| ------------------------|
-| Postgres, Parquet, Local Single File        | Header 2              |                         |
-| Postgres, Parquet, 250k Record Batches      | Header 2              |                         |
+| Postgres, Parquet, Local Single File        | 4.9 secs              |                         |
+| Postgres, Parquet, 250k Record Batches      | 5.3 secs              |                         |
 
 
 
