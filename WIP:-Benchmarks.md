@@ -4,8 +4,8 @@ This page will contain benchmarks to get an idea of librarian performance agains
 
 | Test Case                                   | 1MM Property Sales    | 4MM Consumer Complaints |
 |---------------------------------------------|-----------------------| ------------------------|
-| Postgres, Parquet, Local Single File        | 4.9 secs              |                         |
-| Postgres, Parquet, 250k Record Batches      | 5.3 secs              |                         |
+| Postgres, Parquet, Local Single File        | 4.9 seconds           | 32 seconds              |
+| Postgres, Parquet, 250k Record Batches      | 5.3 seconds           |                         |
 
 
 
@@ -38,8 +38,11 @@ go version go1.21.3 darwin/arm64
 
 # Datasets
 
-| Dataset Name | Description | Data Link   | Schema Link              | Configuration Link | Input # of Rows | Parquet Size Bytes |
-|--------------|-------------|-------------|--------------------------| -------------------|-----------------|--------------------|
+| Dataset Name         | Description | Data Link   | Schema Link              | Configuration Link | Input # of Rows | Parquet Size Bytes |
+|----------------------|-------------|-------------|--------------------------| -------------------|-----------------|--------------------|
+| 1MM Property Sales       | desc| data link| schema link | config length | 1097629 | 48MB |
+| 4MM Consumer Complaints  | desc| data link| schema link | config length | 4345833 | 2GB |
+
 
 
 ## 1MM Property Sales
