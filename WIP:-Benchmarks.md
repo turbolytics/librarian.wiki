@@ -54,6 +54,39 @@ https://data.ct.gov/api/views/5mzw-sjtu/rows.csv?accessType=DOWNLOAD
 
 https://www.consumerfinance.gov/data-research/consumer-complaints/#download-the-data
 
+```
+cp ~/Downloads/complaints.csv dev/data/local
+
+
+COPY consumer_complaints(
+    date_received,
+    product,
+    sub_product,
+    issue,
+    sub_issue,
+    consumer_complaint_narrative,
+    company_public_response,
+    company,
+    state,
+    zip_code,
+    tags,
+    consumer_consent_provided,
+    submitted_via,
+    date_sent_to_company,
+    company_response_to_consumer,
+    timely_response,
+    consumer_disputed,
+    complaint_id
+)
+FROM '/tmp/data/local/complaints.csv'
+WITH (
+    FORMAT csv,
+    HEADER true,
+    QUOTE '"',
+    DELIMITER ',',
+    NULL ''
+```
+
 
 
 
